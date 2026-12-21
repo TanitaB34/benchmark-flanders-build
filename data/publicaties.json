@@ -1,5 +1,841 @@
 [
  {
+  "id": "56e4560264899469",
+  "bedrijf": "Bimefy",
+  "datum": "2026-12-20",
+  "week": "2026-W51",
+  "titel": "Dashboard",
+  "url": "https://www.bimefy.com/docs/getting-started/Dashboard",
+  "medium": "bimefy.com",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "Overige"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "889b1e6ae0012408",
+  "bedrijf": "Bimefy",
+  "datum": "2026-12-20",
+  "week": "2026-W51",
+  "titel": "Site Access",
+  "url": "https://www.bimefy.com/docs/Settings-Support/Site-Access",
+  "medium": "bimefy.com",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "Overige"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "c4d827061dd61f21",
+  "bedrijf": "Bimefy",
+  "datum": "2026-12-20",
+  "week": "2026-W51",
+  "titel": "Site Review",
+  "url": "https://www.bimefy.com/docs/Site-Intelligence/Site-Review",
+  "medium": "bimefy.com",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "Overige"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "6a0c64251e2b191f",
+  "bedrijf": "Bimefy",
+  "datum": "2026-12-20",
+  "week": "2026-W51",
+  "titel": "Issue Detection",
+  "url": "https://www.bimefy.com/docs/Site-Intelligence/Issue-Detection",
+  "medium": "bimefy.com",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "Overige"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "2be172b54d2fc2db",
+  "bedrijf": "Bimefy",
+  "datum": "2026-12-20",
+  "week": "2026-W51",
+  "titel": "Site Safety",
+  "url": "https://www.bimefy.com/docs/Site-Intelligence/Site-Safety",
+  "medium": "bimefy.com",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "Overige"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "a7d099e03786f59a",
+  "bedrijf": "Bimefy",
+  "datum": "2026-12-20",
+  "week": "2026-W51",
+  "titel": "4D BIM",
+  "url": "https://www.bimefy.com/docs/Site-Intelligence/4D-BIM",
+  "medium": "bimefy.com",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "BIM & digitaal"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "a49814f9878f20d4",
+  "bedrijf": "BESIX Unitec",
+  "datum": "2026-12-18",
+  "week": "2026-W51",
+  "titel": "Nieuw gebouw van het Luxemburgse Rode Kruis opgeleverd door BESIX, LuxTP en CLE - BESIX Unitec",
+  "url": "https://www.besixunitec.com/nl/news/nieuw-gebouw-van-het-luxemburgse-rode-kruis-opgeleverd-door-besix-luxtp-en-cle",
+  "medium": "besixunitec.com",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "Projecten & werven"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "faed5c8d2684ba8c",
+  "bedrijf": "BESIX Unitec",
+  "datum": "2026-12-18",
+  "week": "2026-W51",
+  "titel": "BESIX, LuxTP et CLE livrent la nouvelle Maison de la Croix-Rouge au Luxembourg - BESIX Unitec",
+  "url": "https://www.besixunitec.com/fr/news/besix-luxtp-et-cle-livrent-la-nouvelle-maison-de-la-croix-rouge-au-luxembourg",
+  "medium": "besixunitec.com",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "Overige"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "ef7bc6ce30fda87e",
+  "bedrijf": "BESIX Infra",
+  "datum": "2026-12-18",
+  "week": "2026-W51",
+  "titel": "BESIX, LuxTP and CLE deliver the new Red Cross headquarters in Luxembourg - BESIX Infra",
+  "url": "https://www.besixinfra.com/en/news/besix-luxtp-and-cle-deliver-the-new-red-cross-headquarters-in-luxembourg",
+  "medium": "besixinfra.com",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "Overige"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "384667fdfd284271",
+  "bedrijf": "BESIX Infra",
+  "datum": "2026-12-18",
+  "week": "2026-W51",
+  "titel": "Nieuw gebouw van het Luxemburgse Rode Kruis opgeleverd door BESIX, LuxTP en CLE - BESIX Infra",
+  "url": "https://www.besixinfra.com/nl/news/nieuw-gebouw-van-het-luxemburgse-rode-kruis-opgeleverd-door-besix-luxtp-en-cle",
+  "medium": "besixinfra.com",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "Projecten & werven"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "f1805771bd3f19e2",
+  "bedrijf": "OpenSpace",
+  "datum": "2026-12-18",
+  "week": "2026-W51",
+  "titel": "Baustellendokumentation im Rechenzentrumsbau",
+  "url": "https://www.openspace.ai/de/blog/was-sie-beim-rechenzentrumsbau-dokumentieren-sollten-bevor-installationen-verdeckt-werden/",
+  "medium": "openspace.ai",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "Overige"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "896445522f609827",
+  "bedrijf": "DEME",
+  "datum": "2026-12-18",
+  "week": "2026-W51",
+  "titel": "Hydraulic Engineer | DEME Group",
+  "url": "https://www.deme-group.com/jobs/hydraulic-engineer-9",
+  "medium": "deme-group.com",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "Overige"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "f9de66500e872773",
+  "bedrijf": "DEME",
+  "datum": "2026-12-18",
+  "week": "2026-W51",
+  "titel": "Secondary steel scope completed at the OranjeWind project | DEME Group",
+  "url": "https://www.deme-group.com/news/secondary-steel-scope-completed-oranjewind-project",
+  "medium": "deme-group.com",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "Projecten & werven"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "51091ae50cb64363",
+  "bedrijf": "Vanhout",
+  "datum": "2026-12-18",
+  "week": "2026-W51",
+  "titel": "Nieuw gebouw van het Luxemburgse Rode Kruis opgeleverd door BESIX, LuxTP en CLE - Vanhout",
+  "url": "https://www.vanhout.be/nl/news/nieuw-gebouw-van-het-luxemburgse-rode-kruis-opgeleverd-door-besix-luxtp-en-cle",
+  "medium": "vanhout.be",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "Projecten & werven"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "0d0e3d4b265aa044",
+  "bedrijf": "Archipelago",
+  "datum": "2026-12-18",
+  "week": "2026-W51",
+  "titel": "Comment choisir le bon matÃ©riau pour chaque projet ? | Archipelago",
+  "url": "https://www.archipelago.eu/fr/actualites-evenements/actualites/comment-choisir-le-bon-materiau-pour-chaque-projet",
+  "medium": "archipelago.eu",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "Overige"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "8e0bfaa56d344840",
+  "bedrijf": "Archipelago",
+  "datum": "2026-12-18",
+  "week": "2026-W51",
+  "titel": "Wat maakt een materiaal de juiste keuze voor een project? | Archipelago",
+  "url": "https://www.archipelago.eu/nl/nieuws-evenementen/nieuws/wat-maakt-een-materiaal-de-juiste-keuze-voor-een-project",
+  "medium": "archipelago.eu",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "Projecten & werven"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "d626e79033dd5695",
+  "bedrijf": "Archipelago",
+  "datum": "2026-12-18",
+  "week": "2026-W51",
+  "titel": "What makes a material right for a project? | Archipelago",
+  "url": "https://www.archipelago.eu/news-events/news/what-makes-a-material-right-for-a-project",
+  "medium": "archipelago.eu",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "Projecten & werven"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "49047ca364958417",
+  "bedrijf": "Antea Group",
+  "datum": "2026-12-18",
+  "week": "2026-W51",
+  "titel": "Revit Designer / BIM coÃ¶rdinator | Antea Group",
+  "url": "https://anteagroup.be/vacatures/revit-designer",
+  "medium": "anteagroup.be",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "BIM & digitaal"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "7ce6571d6c0fe338",
+  "bedrijf": "Antea Group",
+  "datum": "2026-12-18",
+  "week": "2026-W51",
+  "titel": "Projectleider grondwatermodellering en bemalingen | Antea Group",
+  "url": "https://anteagroup.be/vacatures/projectleider-grondwatermodellering-en-bemalingen",
+  "medium": "anteagroup.be",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "Projecten & werven",
+   "HR & talent"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "74a47398c9dc3f08",
+  "bedrijf": "Antea Group",
+  "datum": "2026-12-18",
+  "week": "2026-W51",
+  "titel": "Blue Deal Waterprojectmanager | Antea Group",
+  "url": "https://anteagroup.be/vacatures/blue-deal-waterprojectmanager",
+  "medium": "anteagroup.be",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "Projecten & werven"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "bad516655c03c09f",
+  "bedrijf": "Buildwise",
+  "datum": "2026-12-18",
+  "week": "2026-W51",
+  "titel": "EDORA - Winter Event : Maîtrise et décarbonation de l'énergie thermique dans le bâtiment - Liège (19/01/2027)",
+  "url": "https://www.buildwise.be/fr/agenda/edora-winter-event-maitrise-et-decarbonation-de-lenergie-thermique-dans-le-batiment-liege-19012027/",
+  "medium": "buildwise.be",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "Events & awards"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "b6d70230b1d9989b",
+  "bedrijf": "OpenSpace",
+  "datum": "2026-12-17",
+  "week": "2026-W51",
+  "titel": "2026: A big year & a bigger one ahead",
+  "url": "https://www.openspace.ai/blog/openspace-2026-review/",
+  "medium": "openspace.ai",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "Projecten & werven",
+   "Bedrijf & financieel"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": "Jeevan Kalanithi is CEO & Co-Founder of OpenSpace Every December I get to write my favorite note of the year, and it starts with two words: thank you. To our customers, partners, and everyone who uses OpenSpace on your projects, you made…"
+ },
+ {
+  "id": "74762457d00f531f",
+  "bedrijf": "OpenSpace",
+  "datum": "2026-12-17",
+  "week": "2026-W51",
+  "titel": "Visual Intelligence for Oil & Gas Construction | OpenSpace",
+  "url": "https://www.openspace.ai/solutions/oil-and-gas/",
+  "medium": "openspace.ai",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "Overige"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "b428ed41e0b1503b",
+  "bedrijf": "OpenSpace",
+  "datum": "2026-12-17",
+  "week": "2026-W51",
+  "titel": "A first look at the OpenSpace Agent: do (way) more with your project data - OpenSpace",
+  "url": "https://www.openspace.ai/resources/webinars/a-first-look-at-the-openspace-agent-do-way-more-with-your-project-data/",
+  "medium": "openspace.ai",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "BIM & digitaal",
+   "Projecten & werven"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "c75cb50f621e0a6a",
+  "bedrijf": "OpenSpace",
+  "datum": "2026-12-17",
+  "week": "2026-W51",
+  "titel": "OpenSpace end-of-year release roundup - OpenSpace",
+  "url": "https://www.openspace.ai/events/openspace-end-of-year-release-roundup-2026/",
+  "medium": "openspace.ai",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "Overige"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "d7f4938606e4b2a7",
+  "bedrijf": "OpenSpace",
+  "datum": "2026-12-17",
+  "week": "2026-W51",
+  "titel": "BIM World MUNICH 2026 – Visual Intelligence | OpenSpace",
+  "url": "https://www.openspace.ai/de/ressourcen-infos/videos/bim-world-2026-visual-intelligence-im-bauwesen-outcome-statt-output/",
+  "medium": "openspace.ai",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "BIM & digitaal"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "26b52db6dc514eb7",
+  "bedrijf": "OpenSpace",
+  "datum": "2026-12-17",
+  "week": "2026-W51",
+  "titel": "Bevustuc supports change orders with OpenSpace",
+  "url": "https://www.openspace.ai/resources/case-studies/bevustuc-supports-change-orders-with-openspace/",
+  "medium": "openspace.ai",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "Overige"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "2af68f36555b7c8a",
+  "bedrijf": "Archipelago",
+  "datum": "2026-12-17",
+  "week": "2026-W51",
+  "titel": "AZ Diest heeft een BBH award gewonnen | Archipelago",
+  "url": "https://www.archipelago.eu/nl/nieuws-evenementen/nieuws/goud-voor-az-diest-waar-zorg-en-stad-elkaar-ontmoeten",
+  "medium": "archipelago.eu",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "Events & awards"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "ff93f9e519e66090",
+  "bedrijf": "Archipelago",
+  "datum": "2026-12-17",
+  "week": "2026-W51",
+  "titel": "AZ Diest wins a BBH award | Archipelago",
+  "url": "https://www.archipelago.eu/news-events/news/gold-for-az-diest-where-care-meets-the-city",
+  "medium": "archipelago.eu",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "Events & awards"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "36c89586454c3b67",
+  "bedrijf": "Archipelago",
+  "datum": "2026-12-17",
+  "week": "2026-W51",
+  "titel": "AZ Diest laurÃ©at des BBH awards | Archipelago",
+  "url": "https://www.archipelago.eu/fr/actualites-evenements/actualites/l-or-pour-az-diest-quand-les-soins-rencontrent-la-ville",
+  "medium": "archipelago.eu",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "Events & awards"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "ecfe055c8c411d52",
+  "bedrijf": "Haex",
+  "datum": "2026-12-17",
+  "week": "2026-W51",
+  "titel": "Projectleider retail - Haex.be : Haex.be",
+  "url": "https://haex.be/vacatures/projectleider-retail/",
+  "medium": "haex.be",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "Projecten & werven",
+   "HR & talent"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "f5f439310a383241",
+  "bedrijf": "Haex",
+  "datum": "2026-12-17",
+  "week": "2026-W51",
+  "titel": "Calculator - Haex.be : Haex.be",
+  "url": "https://haex.be/vacatures/calculator/",
+  "medium": "haex.be",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "HR & talent"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "ade741edfc9a59ca",
+  "bedrijf": "Haex",
+  "datum": "2026-12-17",
+  "week": "2026-W51",
+  "titel": "Controller - Haex.be : Haex.be",
+  "url": "https://haex.be/vacatures/controller/",
+  "medium": "haex.be",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "Overige"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "3eb545a83c0aecee",
+  "bedrijf": "Buildwise",
+  "datum": "2026-12-17",
+  "week": "2026-W51",
+  "titel": "Digital Construction Engineer-Data Expert",
+  "url": "https://www.buildwise.be/fr/travailler-au-buildwise/nos-offres-demploi-buildwise/digital-construction-engineer-data-expert/",
+  "medium": "buildwise.be",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "BIM & digitaal"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "e8e9973ff36793f3",
+  "bedrijf": "Buildwise",
+  "datum": "2026-12-17",
+  "week": "2026-W51",
+  "titel": "R&D Business Engineer – Business Models & Ecosystems",
+  "url": "https://www.buildwise.be/fr/travailler-au-buildwise/nos-offres-demploi-buildwise/rd-business-engineer-business-models-ecosystems/",
+  "medium": "buildwise.be",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "Overige"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "b0dbd596434ecfc1",
+  "bedrijf": "Buildwise",
+  "datum": "2026-12-17",
+  "week": "2026-W51",
+  "titel": "R&D Engineer – Building Technologies: HVAC, Domestic Hot Water & Controls",
+  "url": "https://www.buildwise.be/fr/travailler-au-buildwise/nos-offres-demploi-buildwise/rd-engineer-building-technologies-hvac-domestic-hot-water-controls/",
+  "medium": "buildwise.be",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "Overige"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "2ae16576d9f9ce31",
+  "bedrijf": "OpenSpace",
+  "datum": "2026-12-16",
+  "week": "2026-W51",
+  "titel": "Visual Intelligence voor grote bouwprojecten | OpenSpace",
+  "url": "https://www.openspace.ai/nl/oplossingen/grote-bouwprojecten/",
+  "medium": "openspace.ai",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "Projecten & werven"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "5af51734c035d7a6",
+  "bedrijf": "DEME",
+  "datum": "2026-12-16",
+  "week": "2026-W51",
+  "titel": "Euronext rings the opening bell at DEME! | DEME Group",
+  "url": "https://www.deme-group.com/news/euronext-rings-opening-bell-deme",
+  "medium": "deme-group.com",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "Overige"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "6d2a0e357e2555d7",
+  "bedrijf": "DEME",
+  "datum": "2026-12-16",
+  "week": "2026-W51",
+  "titel": "Minister Annick De Ridder tests remote-operated bulldozer at Oosterweel | DEME Group",
+  "url": "https://www.deme-group.com/news/minister-annick-de-ridder-tests-remote-operated-bulldozer-oosterweel",
+  "medium": "deme-group.com",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "Overige"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "918a7cff873217ad",
+  "bedrijf": "DEME",
+  "datum": "2026-12-16",
+  "week": "2026-W51",
+  "titel": "Cable installation begins at Oranje Wind offshore wind farm | DEME Group",
+  "url": "https://www.deme-group.com/news/cable-installation-begins-oranje-wind-offshore-wind-farm",
+  "medium": "deme-group.com",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "Overige"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "f6354fb877537bf2",
+  "bedrijf": "DEME",
+  "datum": "2026-12-16",
+  "week": "2026-W51",
+  "titel": "Designing with nature in the Venice Lagoon | DEME Group",
+  "url": "https://www.deme-group.com/news/designing-nature-venice-lagoon",
+  "medium": "deme-group.com",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "Overige"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "7450dfaab266bfa1",
+  "bedrijf": "DEME",
+  "datum": "2026-12-16",
+  "week": "2026-W51",
+  "titel": "DEME wins contract for maintenance dredging on the Elbe River in Germany | DEME Group",
+  "url": "https://www.deme-group.com/news/deme-wins-contract-maintenance-dredging-elbe-river-germany",
+  "medium": "deme-group.com",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "Projecten & werven"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "4d9662a64d046e10",
+  "bedrijf": "Haex",
+  "datum": "2026-12-16",
+  "week": "2026-W51",
+  "titel": "Spontane Sollicitaties - Haex.be : Haex.be",
+  "url": "https://haex.be/vacatures/spontane-solicitatie/",
+  "medium": "haex.be",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "Overige"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "59b32d32f3138a34",
+  "bedrijf": "Buildwise",
+  "datum": "2026-12-16",
+  "week": "2026-W51",
+  "titel": "ECAM - Hackathon : Construction site, Pain to solution - Bruxelles (11+12/02/2027)",
+  "url": "https://www.buildwise.be/fr/agenda/ecam-hackathon-construction-site-pain-to-solution-bruxelles-11plus12022027/",
+  "medium": "buildwise.be",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "Overige"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "f687708c9a97b3ca",
+  "bedrijf": "OpenSpace",
+  "datum": "2026-12-15",
+  "week": "2026-W51",
+  "titel": "The jobsite record defensibility standard: Construction documentation standards that hold up in a claim",
+  "url": "https://www.openspace.ai/blog/the-jobsite-record-defensibility-standard/",
+  "medium": "openspace.ai",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "HR & talent"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": "A five-part construction documentation standard with a scorecard to test whether your jobsite records will hold up when a claim or dispute lands. The post The jobsite record defensibility standard: Construction documentation standards…"
+ },
+ {
+  "id": "d3bb2db840c638b0",
+  "bedrijf": "OpenSpace",
+  "datum": "2026-12-15",
+  "week": "2026-W51",
+  "titel": "The construction documentation maturity model: Score your jobsite record from Level 1 to 5",
+  "url": "https://www.openspace.ai/blog/the-construction-documentation-maturity-model/",
+  "medium": "openspace.ai",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "HR & talent"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": "Construction documentation runs on five maturity levels, from ad hoc phone photos to AI-verified progress. Score your portfolio and find your next step up. The post The construction documentation maturity model: Score your jobsite record…"
+ },
+ {
+  "id": "53d347d816dd7bdb",
+  "bedrijf": "OpenSpace",
+  "datum": "2026-12-15",
+  "week": "2026-W51",
+  "titel": "Visual Intelligence für große Bauprojekte | OpenSpace",
+  "url": "https://www.openspace.ai/de/loesungen/grosse-bauprojekte/",
+  "medium": "openspace.ai",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "Overige"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "5a8b9520ab37ff5e",
+  "bedrijf": "OpenSpace",
+  "datum": "2026-12-15",
+  "week": "2026-W51",
+  "titel": "Webinar: Streamlining collaboration with OpenSpace",
+  "url": "https://www.openspace.ai/resources/webinars/streamlining-collaboration-with-openspace/",
+  "medium": "openspace.ai",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "Events & awards"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "2e8473470e5d46d0",
+  "bedrijf": "DEME",
+  "datum": "2026-12-15",
+  "week": "2026-W51",
+  "titel": "Princess Elisabeth Island filled with sand and ready for winter | DEME Group",
+  "url": "https://www.deme-group.com/news/princess-elisabeth-island-filled-sand-and-ready-winter",
+  "medium": "deme-group.com",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "Events & awards"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "435764506c0f48ba",
+  "bedrijf": "Buildwise",
+  "datum": "2026-12-15",
+  "week": "2026-W51",
+  "titel": "Embuild VOB - Formation MS Project - Chaineux (26/03/2027)",
+  "url": "https://www.buildwise.be/fr/agenda/embuild-vob-formation-ms-project-chaineux-26032027/",
+  "medium": "buildwise.be",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "Projecten & werven"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "c6219b18986bd504",
+  "bedrijf": "Buildwise",
+  "datum": "2026-12-15",
+  "week": "2026-W51",
+  "titel": "Embuild VOB - Formation MS Project - Liège (5/03/2027) (1)",
+  "url": "https://www.buildwise.be/fr/agenda/embuild-vob-formation-ms-project-liege-5032027-1/",
+  "medium": "buildwise.be",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "Projecten & werven"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "b2121b39349e567d",
+  "bedrijf": "Buildwise",
+  "datum": "2026-12-15",
+  "week": "2026-W51",
+  "titel": "Embuild Hainaut - Formation MS Project - Mons (7+14+21/04/2027)",
+  "url": "https://www.buildwise.be/fr/agenda/embuild-hainaut-formation-ms-project-mons-7plus14plus21042027/",
+  "medium": "buildwise.be",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "Projecten & werven"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
   "id": "106734ec2b9f8f32",
   "bedrijf": "Bao Living",
   "datum": "2026-12-14",
@@ -1058,6 +1894,24 @@
   ],
   "naam_in_titel": true,
   "samenvatting": ""
+ },
+ {
+  "id": "7156799c205cba69",
+  "bedrijf": "Roofyou",
+  "datum": "2026-12-14",
+  "week": "2026-W51",
+  "titel": "RoofYou geeft 43 ton EPDM-afval een tweede leven: 100 procent recycling tegen halve kosten",
+  "url": "https://kunststofenrubber.nl/2026/12/14/roofyou-geeft-43-ton-epdm-afval-een-tweede-leven-100-procent-recycling-tegen-halve-kosten/",
+  "medium": "kunststofenrubber.nl",
+  "bron": "Bing Nieuws",
+  "kanaal": "Pers & nieuws",
+  "themas": [
+   "Bedrijf & financieel",
+   "BIM & digitaal",
+   "Duurzaamheid"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": "Een afvalstroom omzetten in een nieuwe grondstof én bijna 50 procent besparen op de verwerkingskosten. Dat is het resultaat van een Circularity Scan rond EPDM-recycling, geleid door Circular Rubber ..."
  },
  {
   "id": "7204be7cff3a3b98",
