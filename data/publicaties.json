@@ -1,5 +1,474 @@
 [
  {
+  "id": "c2fd166c8eb2455d",
+  "bedrijf": "Vandersanden",
+  "datum": "2026-12-28",
+  "week": "2026-W53",
+  "titel": "Oude Kuststeen | Vandersanden",
+  "url": "https://www.vandersanden.com/tr-tr/products-and-solutions/oude-kuststeen",
+  "medium": "vandersanden.com",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "Overige"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "3df784692852d317",
+  "bedrijf": "Vandersanden",
+  "datum": "2026-12-28",
+  "week": "2026-W53",
+  "titel": "Berit | Vandersanden",
+  "url": "https://www.vandersanden.com/nl-be/products-and-solutions/berit",
+  "medium": "vandersanden.com",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "Overige"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "0af8bc2ba1ddcd13",
+  "bedrijf": "Banimmo",
+  "datum": "2026-12-26",
+  "week": "2026-W52",
+  "titel": "Dividend aandeel Banimmo",
+  "url": "https://www.beursgenoten.nl/koersen/euronext-brussel/banimmo/dividend",
+  "medium": "beursgenoten",
+  "bron": "Bing Nieuws",
+  "kanaal": "Pers & nieuws",
+  "themas": [
+   "Events & awards"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": "Bekijk bij Beursgenoten de laatste informatie rondom het dividend & rendement van Banimmo."
+ },
+ {
+  "id": "e161c6f22e9fcd1a",
+  "bedrijf": "DEME",
+  "datum": "2026-12-24",
+  "week": "2026-W52",
+  "titel": "Celebrating 150 Years: The Final Chapters | DEME Group",
+  "url": "https://www.deme-group.com/news/celebrating-150-years-final-chapters",
+  "medium": "deme-group.com",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "Overige"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "4e0560671ae5c987",
+  "bedrijf": "Banimmo",
+  "datum": "2026-12-24",
+  "week": "2026-W52",
+  "titel": "Vastgoed trekt Brusselse beurs hoger",
+  "url": "https://www.tijd.be/markten-live/homepage/vastgoed-trekt-brusselse-beurs-hoger/10683055.html",
+  "medium": "De Tijd",
+  "bron": "Google Nieuws",
+  "kanaal": "Pers & nieuws",
+  "themas": [
+   "Events & awards"
+  ],
+  "naam_in_titel": false,
+  "samenvatting": "Vermeld in de artikeltekst (artikel achter een cookie- of betaalmuur, niet automatisch nagelezen).",
+  "vermelding": true
+ },
+ {
+  "id": "9cc06b3fa84675aa",
+  "bedrijf": "OpenSpace",
+  "datum": "2026-12-23",
+  "week": "2026-W52",
+  "titel": "Construction AI starts with the best data | OpenSpace",
+  "url": "https://www.openspace.ai/news/jeevan-kalanithi-on-why-the-best-data-gives-builders-an-ai-edge/",
+  "medium": "openspace.ai",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "BIM & digitaal"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "12366854173443aa",
+  "bedrijf": "DEME",
+  "datum": "2026-12-23",
+  "week": "2026-W52",
+  "titel": "Senior Maximo Technical Developer | DEME Group",
+  "url": "https://www.deme-group.com/jobs/senior-maximo-technical-developer",
+  "medium": "deme-group.com",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "Overige"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "162956112ccd690a",
+  "bedrijf": "DEME",
+  "datum": "2026-12-23",
+  "week": "2026-W52",
+  "titel": "Docking Planning Engineer | DEME Group",
+  "url": "https://www.deme-group.com/jobs/docking-planning-engineer",
+  "medium": "deme-group.com",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "Overige"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "741fcbba49bc4ca2",
+  "bedrijf": "Nelissen",
+  "datum": "2026-12-23",
+  "week": "2026-W52",
+  "titel": "Uitbreiding Nelissen Steenfabrieken met 19 hectare stap dichterbij",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWWlXOWxldmVLbHFnYjVXUFlnUE15Rl94SjM1blM4YlM3c0JzQWt0ejJtOElkTjR4dWc2RnRMU0VxRW9VVDNSSE9GSEl0TVY3SnBlZURWRFFVbjJJLTRiZEo5ekM2cjFHdDVhZXdKTkg0M0lGd1FkR0FlOE5SbVJPRzZscFB1WlNUMmtMdU5NWnlweVh0VU11SExGSkI4WFFpMUNNbzBB?oc=5",
+  "medium": "HLN",
+  "bron": "Google Nieuws",
+  "kanaal": "Pers & nieuws",
+  "themas": [
+   "Overige"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": "Uitbreiding Nelissen Steenfabrieken met 19 hectare stap dichterbij HLN"
+ },
+ {
+  "id": "a4a857745bc96b66",
+  "bedrijf": "Nelissen",
+  "datum": "2026-12-23",
+  "week": "2026-W52",
+  "titel": "GEMEENTERAAD. Lanaken investeert in 2027 voor 10,6 miljoen en wijzigt belastingen niet",
+  "url": "https://www.hbvl.be/regio/limburg/lanaken/gemeenteraad.-lanaken-investeert-in-2027-voor-106-miljoen-en-wijzigt-belastingen-niet/166632858.html",
+  "medium": "HBVL",
+  "bron": "Google Nieuws",
+  "kanaal": "Pers & nieuws",
+  "themas": [
+   "Bedrijf & financieel"
+  ],
+  "naam_in_titel": false,
+  "samenvatting": "Vermeld in de artikeltekst (artikel achter een cookie- of betaalmuur, niet automatisch nagelezen).",
+  "vermelding": true
+ },
+ {
+  "id": "537c9cc8c91f7164",
+  "bedrijf": "OpenSpace",
+  "datum": "2026-12-22",
+  "week": "2026-W52",
+  "titel": "What happens when jobsite photos actually turn into usable data",
+  "url": "https://www.openspace.ai/blog/construction-photo-management/",
+  "medium": "openspace.ai",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "BIM & digitaal",
+   "HR & talent"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": "Progress photos pile up fast on a jobsite. See how construction photo management software turns that raw footage into data teams can actually use. The post What happens when jobsite photos actually turn into usable data appeared first on…"
+ },
+ {
+  "id": "6da895973b5cff01",
+  "bedrijf": "OpenSpace",
+  "datum": "2026-12-22",
+  "week": "2026-W52",
+  "titel": "The construction QA/QC checklist for every project phase",
+  "url": "https://www.openspace.ai/blog/construction-qa-qc-checklist/",
+  "medium": "openspace.ai",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "Projecten & werven"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": "Use this construction quality control checklist to plan QA/QC by phase, document inspections with photos, and close out issues before they turn into rework. The post The construction QA/QC checklist for every project phase appeared first…"
+ },
+ {
+  "id": "061b14e55eee5eec",
+  "bedrijf": "OpenSpace",
+  "datum": "2026-12-22",
+  "week": "2026-W52",
+  "titel": "OpenSpace AI Field Documentation for HVAC Contractors",
+  "url": "https://www.openspace.ai/news/openspace-in-smacna-less-paperwork-for-sheet-metal-and-hvac-crews/",
+  "medium": "openspace.ai",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "BIM & digitaal",
+   "Projecten & werven"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "91d97a10994b3a71",
+  "bedrijf": "OpenSpace",
+  "datum": "2026-12-22",
+  "week": "2026-W52",
+  "titel": "OpenSpace CEO: AI Will Augment Skilled Workers in 2027",
+  "url": "https://www.openspace.ai/news/openspace-ceo-ai-will-augment-skilled-workers-in-2027/",
+  "medium": "openspace.ai",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "BIM & digitaal",
+   "Bedrijf & financieel"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "ad690541c5db1b9a",
+  "bedrijf": "Nelissen",
+  "datum": "2026-12-22",
+  "week": "2026-W52",
+  "titel": "Welke gevelsteen kies je voor een moderne woning? | Nelissen Steenfabrieken",
+  "url": "https://www.nelissen.be/nl-be/inspiratie/tips-advies/welke-gevelsteen-voor-een-moderne-woning",
+  "medium": "nelissen.be",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "Overige"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "6d58fff3ad9393ed",
+  "bedrijf": "Nelissen",
+  "datum": "2026-12-22",
+  "week": "2026-W52",
+  "titel": "Quelle brique de parement choisir pour une maison moderne ? | Nelissen Steenfabrieken",
+  "url": "https://www.nelissen.be/fr-be/inspiration/conseils-astuces/quelle-brique-pour-une-maison-moderne",
+  "medium": "nelissen.be",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "Overige"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "582ef192ac47afb0",
+  "bedrijf": "Nelissen",
+  "datum": "2026-12-22",
+  "week": "2026-W52",
+  "titel": "Welchen Verblender wählen Sie für ein modernes Haus? | Nelissen Steenfabrieken",
+  "url": "https://www.nelissen.be/de-de/inspiration/tipps-ratgeber/welchen-verblender-fuer-ein-modernes-haus",
+  "medium": "nelissen.be",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "Overige"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "412477a6cc4cf230",
+  "bedrijf": "Nelissen",
+  "datum": "2026-12-22",
+  "week": "2026-W52",
+  "titel": "Which facing brick should you choose for a modern home? | Nelissen Steenfabrieken",
+  "url": "https://www.nelissen.be/en-gb/inspiration/tips-advice/which-brick-modern-home",
+  "medium": "nelissen.be",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "Overige"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "1b379ed3c49afa3e",
+  "bedrijf": "Nelissen",
+  "datum": "2026-12-22",
+  "week": "2026-W52",
+  "titel": "Baksteen in het plafond: hoe je de gevel naadloos doortrekt in een oversteek of interieur | Nelissen Steenfabrieken",
+  "url": "https://www.nelissen.be/nl-be/inspiratie/tips-advies/baksteen-in-het-plafond",
+  "medium": "nelissen.be",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "Overige"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "8493aca76f0db848",
+  "bedrijf": "Nelissen",
+  "datum": "2026-12-22",
+  "week": "2026-W52",
+  "titel": "La brique au plafond : comment prolonger la façade sans rupture dans un débord ou un intérieur | Nelissen Steenfabrieken",
+  "url": "https://www.nelissen.be/fr-be/inspiration/conseils-astuces/la-brique-au-plafond",
+  "medium": "nelissen.be",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "Overige"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "4b97669ac665b147",
+  "bedrijf": "Nelissen",
+  "datum": "2026-12-22",
+  "week": "2026-W52",
+  "titel": "Verblender an der Decke: So ziehen Sie die Fassade nahtlos in einen Überstand oder den Innenraum weiter | Nelissen Steenfabrieken",
+  "url": "https://www.nelissen.be/de-de/inspiration/tipps-ratgeber/verblender-der-decke",
+  "medium": "nelissen.be",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "Overige"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "4cd1c76726243ee8",
+  "bedrijf": "Nelissen",
+  "datum": "2026-12-22",
+  "week": "2026-W52",
+  "titel": "Brick on the ceiling: how to continue the façade seamlessly into an overhang or interior | Nelissen Steenfabrieken",
+  "url": "https://www.nelissen.be/en-gb/inspiration/tips-advice/brick-ceiling",
+  "medium": "nelissen.be",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "Overige"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "1fbc7ce93c65edc5",
+  "bedrijf": "Antea Group",
+  "datum": "2026-12-22",
+  "week": "2026-W52",
+  "titel": "L'Ãchelle de Performance CO2 : bilan de 2026 et perspectives pour 2027 | Antea Group",
+  "url": "https://anteagroup.be/fr-be/actualites-media/actualite/echelle-de-performance-co2-bilan-2026-et-objectifs-2027",
+  "medium": "anteagroup.be",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "Duurzaamheid"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "74a3dcdeb65620fa",
+  "bedrijf": "Antea Group",
+  "datum": "2026-12-22",
+  "week": "2026-W52",
+  "titel": "COâ-Prestatieladder: terugblik op 2026 en vooruitblik naar 2027 | Antea Group",
+  "url": "https://anteagroup.be/nieuws-media/nieuws/co-prestatieladder-terugblik-op-2026-en-vooruitblik-naar-2027",
+  "medium": "anteagroup.be",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "Overige"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "bad04d4b8f2a026a",
+  "bedrijf": "Antea Group",
+  "datum": "2026-12-22",
+  "week": "2026-W52",
+  "titel": "Nouvelle norme ISO 14001 : qu'est-ce que cette rÃ©vision change pour votre entreprise ? | Antea Group",
+  "url": "https://anteagroup.be/fr-be/actualites-media/actualite/nouvelle-norme-iso-14001-quest-ce-que-cette-revision-change-pour-votre-entreprise",
+  "medium": "anteagroup.be",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "Overige"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "cbe4ed080269eb41",
+  "bedrijf": "Antea Group",
+  "datum": "2026-12-22",
+  "week": "2026-W52",
+  "titel": "Nieuwe ISO 14001-norm: wat betekent de herziening voor jouw bedrijf? | Antea Group",
+  "url": "https://anteagroup.be/nieuws-media/nieuws/nieuwe-iso-14001-norm-wat-betekent-de-herziening-voor-jouw-bedrijf",
+  "medium": "anteagroup.be",
+  "bron": "Website",
+  "kanaal": "Eigen kanalen",
+  "themas": [
+   "Overige"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": ""
+ },
+ {
+  "id": "bc2a7b4897ccdd05",
+  "bedrijf": "Nelissen",
+  "datum": "2026-12-21",
+  "week": "2026-W52",
+  "titel": "Steenfabriek Nelissen in Lanaken mag van Vlaanderen uitbreiden, compensatie voor ingenomen landbouwgrond",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSER0R25ONGRfMjVTSW1IMjJEZ3pKMjYwT1hQSGhWbUpiZUxtUzZxMmFoU0hwMnptNnlXZ0lmLWJ0RTdTY3I5ZWRmaE02SzlzVjBuTlV4THc5QW93enYyWi1xYWVHVHlSRmU2S0RxYkZOdUtZYThrYUZNaGhnMUp5c0M3cVVXN3ZoT001d2F2c0dJTi1qM1lSd1k5eXRvZmhVY0ZYaW9FYw?oc=5",
+  "medium": "VRT",
+  "bron": "Google Nieuws",
+  "kanaal": "Pers & nieuws",
+  "themas": [
+   "Overige"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": "Steenfabriek Nelissen in Lanaken mag van Vlaanderen uitbreiden, compensatie voor ingenomen landbouwgrond VRT"
+ },
+ {
+  "id": "f509b4e789d0fe28",
+  "bedrijf": "Nelissen",
+  "datum": "2026-12-21",
+  "week": "2026-W52",
+  "titel": "Vlaanderen geeft groen licht voor uitbreidingsplannen steenfabriek Nelissen in Lanaken",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc2l5aXRncG81R2lmSmxmcmIwd3hJRTl0UnVseW5JbHNjUVNHaFRPN0F0emdJRWViaUwxRE55dTdiUWg5X1NDTU80OF9idGFYV0RrWEhLNVBEaERwak80X2hTM3VTSG1kVERpRlF0Q2JrTXppVUtwM1ZMQUprWjBHVC1ES04tNzUtZHlwanZWQ0dwSm94NzFITnVfeXg1S0NRYThuOEtqdTRjTTY4c0trd0RMVGhLLXFCLTBj?oc=5",
+  "medium": "TV Limburg",
+  "bron": "Google Nieuws",
+  "kanaal": "Pers & nieuws",
+  "themas": [
+   "Overige"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": "Vlaanderen geeft groen licht voor uitbreidingsplannen steenfabriek Nelissen in Lanaken TV Limburg"
+ },
+ {
+  "id": "4a661bf177e33d43",
+  "bedrijf": "Nelissen",
+  "datum": "2026-12-21",
+  "week": "2026-W52",
+  "titel": "Toename van Nelissen is nakend",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9PaE9HVXpOdzNxaENTRTNsUEpIc2swT3JTSHkzbFB3STJ1a2ZkbVVJQUpORUl0dnFzTDlUM2VDR2ktX1BSZS1BVDJBLUt6S3NUNlpZeDkzU3JXRGVBQVRBUU44WlNoR1Z1WWtTWWVIWQ?oc=5",
+  "medium": "Made in",
+  "bron": "Google Nieuws",
+  "kanaal": "Pers & nieuws",
+  "themas": [
+   "Overige"
+  ],
+  "naam_in_titel": true,
+  "samenvatting": "Toename van Nelissen is nakend Made in"
+ },
+ {
   "id": "56e4560264899469",
   "bedrijf": "Bimefy",
   "datum": "2026-12-20",
